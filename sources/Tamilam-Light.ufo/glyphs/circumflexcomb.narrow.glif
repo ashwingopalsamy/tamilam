@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb.narrow" format="2">
+  <anchor x="330" y="1000" name="_Ltop"/>
+  <anchor x="330" y="1424" name="Ltop"/>
+  <outline>
+    <contour>
+      <point x="398.764" y="1417.616"/>
+      <point x="387.59" y="1424"/>
+      <point x="376" y="1424" type="curve"/>
+      <point x="284" y="1424" type="line"/>
+      <point x="272.41" y="1424"/>
+      <point x="261.236" y="1417.616"/>
+      <point x="255" y="1407" type="curve"/>
+      <point x="144" y="1218" type="line"/>
+      <point x="131.558" y="1196.816"/>
+      <point x="147.002" y="1170"/>
+      <point x="172" y="1170" type="curve"/>
+      <point x="216" y="1170" type="line"/>
+      <point x="227.046" y="1170"/>
+      <point x="237.22" y="1176.166"/>
+      <point x="243" y="1186" type="curve"/>
+      <point x="330" y="1334" type="line"/>
+      <point x="417" y="1186" type="line"/>
+      <point x="422.78" y="1176.166"/>
+      <point x="432.954" y="1170"/>
+      <point x="444" y="1170" type="curve"/>
+      <point x="488" y="1170" type="line"/>
+      <point x="512.998" y="1170"/>
+      <point x="528.442" y="1196.816"/>
+      <point x="516" y="1218" type="curve"/>
+      <point x="405" y="1407" type="line"/>
+    </contour>
+  </outline>
+</glyph>

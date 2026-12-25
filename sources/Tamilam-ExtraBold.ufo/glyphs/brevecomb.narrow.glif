@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb.narrow" format="2">
+  <anchor x="382" y="1000" name="_Ltop"/>
+  <anchor x="382" y="1400" name="Ltop"/>
+  <outline>
+    <contour>
+      <point x="466.83" y="1400"/>
+      <point x="449.684" y="1384.576"/>
+      <point x="444" y="1363" type="curve"/>
+      <point x="435.338" y="1324.838"/>
+      <point x="411.914" y="1300"/>
+      <point x="382" y="1300" type="curve"/>
+      <point x="352.086" y="1300"/>
+      <point x="328.662" y="1324.838"/>
+      <point x="320" y="1363" type="curve"/>
+      <point x="314.316" y="1384.576"/>
+      <point x="297.17" y="1400"/>
+      <point x="278" y="1400" type="curve"/>
+      <point x="182" y="1400" type="line"/>
+      <point x="153.576" y="1400"/>
+      <point x="131.794" y="1376.838"/>
+      <point x="135" y="1350" type="curve"/>
+      <point x="153.17" y="1201.22"/>
+      <point x="253.414" y="1100"/>
+      <point x="382" y="1100" type="curve"/>
+      <point x="510.586" y="1100"/>
+      <point x="610.83" y="1201.22"/>
+      <point x="629" y="1350" type="curve"/>
+      <point x="632.206" y="1376.838"/>
+      <point x="610.424" y="1400"/>
+      <point x="582" y="1400" type="curve"/>
+      <point x="486" y="1400" type="line"/>
+    </contour>
+  </outline>
+</glyph>

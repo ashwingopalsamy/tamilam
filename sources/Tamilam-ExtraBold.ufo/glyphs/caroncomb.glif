@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb" format="2">
+  <unicode hex="030C"/>
+  <anchor x="404" y="1000" name="_Ltop"/>
+  <anchor x="404" y="1400" name="Ltop"/>
+  <outline>
+    <contour>
+      <point x="544.704" y="1400"/>
+      <point x="526.202" y="1392.66"/>
+      <point x="513" y="1379" type="curve"/>
+      <point x="397" y="1259" type="line"/>
+      <point x="281" y="1379" type="line"/>
+      <point x="267.798" y="1392.66"/>
+      <point x="249.296" y="1400"/>
+      <point x="230" y="1400" type="curve"/>
+      <point x="157" y="1400" type="line"/>
+      <point x="96.142" y="1400"/>
+      <point x="63.668" y="1327.96"/>
+      <point x="104" y="1283" type="curve"/>
+      <point x="226" y="1147" type="line"/>
+      <point x="241.422" y="1129.808"/>
+      <point x="263.03" y="1120"/>
+      <point x="286" y="1120" type="curve"/>
+      <point x="508" y="1120" type="line"/>
+      <point x="530.97" y="1120"/>
+      <point x="552.578" y="1129.808"/>
+      <point x="568" y="1147" type="curve"/>
+      <point x="690" y="1283" type="line"/>
+      <point x="730.332" y="1327.96"/>
+      <point x="697.858" y="1400"/>
+      <point x="637" y="1400" type="curve"/>
+      <point x="564" y="1400" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,35 @@
+name: A letter looks wrong
+description: A shape, a gap or a joined letter that a Tamil reader would not write that way
+title: "Letter: "
+labels: [letter]
+body:
+  - type: input
+    id: word
+    attributes:
+      label: The letter, and a word it stands in
+      placeholder: "ஞ, as in ஞாயிறு"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong
+      options:
+        - The shape
+        - The space around it
+        - It does not join, or joins wrongly
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: What you see and what you expect
+      description: Add a screenshot. A photo of the right shape, printed or by hand, helps most.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Weight, size and app
+      placeholder: "SemiBold, 16 px, Chrome on Windows"

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutecomb" format="2">
+  <unicode hex="0301"/>
+  <anchor x="604" y="1000" name="_Ltop"/>
+  <anchor x="604" y="1400" name="Ltop"/>
+  <outline>
+    <contour>
+      <point x="649.104" y="1140"/>
+      <point x="660.39" y="1145.338"/>
+      <point x="669" y="1154" type="curve"/>
+      <point x="836" y="1322" type="line"/>
+      <point x="864.732" y="1350.904"/>
+      <point x="844.446" y="1400"/>
+      <point x="804" y="1400" type="curve"/>
+      <point x="718" y="1400" type="line"/>
+      <point x="705.446" y="1400"/>
+      <point x="692.74" y="1394.724"/>
+      <point x="684" y="1385" type="curve"/>
+      <point x="533" y="1217" type="line"/>
+      <point x="506.306" y="1187.302"/>
+      <point x="527.462" y="1140"/>
+      <point x="567" y="1140" type="curve"/>
+      <point x="637" y="1140" type="line"/>
+    </contour>
+  </outline>
+</glyph>

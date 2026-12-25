@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ubreve" format="2">
+  <advance width="1418"/>
+  <unicode hex="016C"/>
+  <anchor x="710" y="0" name="Lbottom"/>
+  <anchor x="1074" y="100" name="Logonek"/>
+  <anchor x="1338" y="1400" name="Ltopright"/>
+  <anchor x="710" y="1742" name="Ltop"/>
+  <outline>
+    <component base="U"/>
+    <component base="brevecomb" xOffset="382" yOffset="342"/>
+  </outline>
+</glyph>

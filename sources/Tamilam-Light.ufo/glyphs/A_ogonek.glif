@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Aogonek" format="2">
+  <advance width="1308"/>
+  <unicode hex="0104"/>
+  <anchor x="654" y="0" name="Lbottom"/>
+  <anchor x="1300" y="0" name="Logonek"/>
+  <anchor x="654" y="1342" name="Ltop"/>
+  <outline>
+    <contour>
+      <point x="19.826" y="24.618"/>
+      <point x="36.508" y="0"/>
+      <point x="61" y="0" type="curve"/>
+      <point x="131" y="0" type="line"/>
+      <point x="144.954" y="0"/>
+      <point x="157.814" y="8.208"/>
+      <point x="163" y="21" type="curve"/>
+      <point x="328" y="428" type="line"/>
+      <point x="980" y="428" type="line"/>
+      <point x="1156" y="0" type="line"/>
+      <point x="1076.43" y="-75.696"/>
+      <point x="986" y="-158.606"/>
+      <point x="986" y="-250" type="curve"/>
+      <point x="986" y="-365.2"/>
+      <point x="1062.2" y="-424"/>
+      <point x="1197" y="-424" type="curve"/>
+      <point x="1240.092" y="-424"/>
+      <point x="1280.808" y="-412.354"/>
+      <point x="1313" y="-394" type="curve"/>
+      <point x="1322.818" y="-388.402"/>
+      <point x="1326.738" y="-375.47"/>
+      <point x="1322" y="-364" type="curve"/>
+      <point x="1303" y="-318" type="line"/>
+      <point x="1297.54" y="-304.778"/>
+      <point x="1282.43" y="-298.464"/>
+      <point x="1268" y="-303" type="curve"/>
+      <point x="1247.088" y="-309.574"/>
+      <point x="1217.456" y="-316"/>
+      <point x="1184" y="-316" type="curve"/>
+      <point x="1132.6" y="-316"/>
+      <point x="1104" y="-292"/>
+      <point x="1104" y="-251" type="curve"/>
+      <point x="1104" y="-157.248"/>
+      <point x="1190.612" y="-83.026"/>
+      <point x="1279" y="-16" type="curve"/>
+      <point x="1291.426" y="-6.576"/>
+      <point x="1295.746" y="10.02"/>
+      <point x="1290" y="24" type="curve"/>
+      <point x="733" y="1379" type="line"/>
+      <point x="727.732" y="1391.814"/>
+      <point x="715.004" y="1400"/>
+      <point x="701" y="1400" type="curve"/>
+      <point x="607" y="1400" type="line"/>
+      <point x="593.01" y="1400"/>
+      <point x="580.25" y="1391.806"/>
+      <point x="575" y="1379" type="curve"/>
+      <point x="29" y="47" type="line"/>
+    </contour>
+    <contour>
+      <point x="932" y="550" type="line"/>
+      <point x="376" y="550" type="line"/>
+      <point x="654" y="1230" type="line"/>
+    </contour>
+  </outline>
+</glyph>

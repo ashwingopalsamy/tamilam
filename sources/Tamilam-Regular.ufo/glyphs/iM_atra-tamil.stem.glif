@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iMatra-tamil.stem" format="2">
+  <advance width="564"/>
+  <outline>
+    <contour>
+      <point x="396.0" y="1579.8"/>
+      <point x="237.76" y="1812.0"/>
+      <point x="28.0" y="1812.0" type="curve"/>
+      <point x="-181.76" y="1812.0"/>
+      <point x="-340.0" y="1579.8"/>
+      <point x="-340.0" y="1272.0" type="curve"/>
+      <point x="-340.0" y="1044.0" type="line"/>
+      <point x="-168.0" y="1044.0" type="line"/>
+      <point x="-168.0" y="1272.0" type="line"/>
+      <point x="-168.0" y="1500.92"/>
+      <point x="-87.64" y="1660.0"/>
+      <point x="28.0" y="1660.0" type="curve"/>
+      <point x="143.64" y="1660.0"/>
+      <point x="224.0" y="1500.92"/>
+      <point x="224.0" y="1272.0" type="curve"/>
+      <point x="224.0" y="46.0" type="line"/>
+      <point x="224.0" y="20.594"/>
+      <point x="244.594" y="0.0"/>
+      <point x="270.0" y="0.0" type="curve"/>
+      <point x="350.0" y="0.0" type="line"/>
+      <point x="375.406" y="0.0"/>
+      <point x="396.0" y="20.594"/>
+      <point x="396.0" y="46.0" type="curve"/>
+      <point x="396.0" y="1272.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

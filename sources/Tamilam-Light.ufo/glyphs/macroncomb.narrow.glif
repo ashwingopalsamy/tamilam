@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macroncomb.narrow" format="2">
+  <anchor x="300" y="1000" name="_Ltop"/>
+  <anchor x="300" y="1278" name="Ltop"/>
+  <outline>
+    <contour>
+      <point x="502" y="1263.494"/>
+      <point x="487.494" y="1278"/>
+      <point x="470" y="1278" type="curve"/>
+      <point x="130" y="1278" type="line"/>
+      <point x="112.506" y="1278"/>
+      <point x="98" y="1263.494"/>
+      <point x="98" y="1246" type="curve"/>
+      <point x="98" y="1190" type="line"/>
+      <point x="98" y="1172.506"/>
+      <point x="112.506" y="1158"/>
+      <point x="130" y="1158" type="curve"/>
+      <point x="470" y="1158" type="line"/>
+      <point x="487.494" y="1158"/>
+      <point x="502" y="1172.506"/>
+      <point x="502" y="1190" type="curve"/>
+      <point x="502" y="1246" type="line"/>
+    </contour>
+  </outline>
+</glyph>

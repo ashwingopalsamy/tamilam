@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iMatra-tamil.curve" format="2">
+  <advance width="510"/>
+  <outline>
+    <contour>
+      <point x="-247.451" y="1090.399"/>
+      <point x="-340.0" y="1282.61"/>
+      <point x="-340.0" y="1416.0" type="curve"/>
+      <point x="-340.0" y="1524.794"/>
+      <point x="-278.162" y="1580.0"/>
+      <point x="-186.0" y="1580.0" type="curve"/>
+      <point x="-28.318" y="1580.0"/>
+      <point x="76.0" y="1418.4"/>
+      <point x="76.0" y="1176.0" type="curve"/>
+      <point x="76.0" y="80.0" type="line"/>
+      <point x="76.0" y="35.818"/>
+      <point x="111.818" y="0.0"/>
+      <point x="156.0" y="0.0" type="curve"/>
+      <point x="296.0" y="0.0" type="line"/>
+      <point x="340.182" y="0.0"/>
+      <point x="376.0" y="35.818"/>
+      <point x="376.0" y="80.0" type="curve"/>
+      <point x="376.0" y="1176.0" type="line"/>
+      <point x="376.0" y="1544.88"/>
+      <point x="147.208" y="1812.0"/>
+      <point x="-186.0" y="1812.0" type="curve"/>
+      <point x="-441.346" y="1812.0"/>
+      <point x="-636.0" y="1655.13"/>
+      <point x="-636.0" y="1416.0" type="curve"/>
+      <point x="-636.0" y="1241.684"/>
+      <point x="-532.566" y="1026.866"/>
+      <point x="-484.0" y="926.0" type="curve"/>
+      <point x="-431.048" y="816.024"/>
+      <point x="-372.0" y="693.39"/>
+      <point x="-372.0" y="560.0" type="curve"/>
+      <point x="-76.0" y="560.0" type="line"/>
+      <point x="-76.0" y="734.316"/>
+      <point x="-152.12" y="892.408"/>
+      <point x="-228.0" y="1050.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-368.0" y="580.0" type="line"/>
+      <point x="-368.0" y="520.0" type="line"/>
+      <point x="-80.0" y="520.0" type="line"/>
+      <point x="-80.0" y="580.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

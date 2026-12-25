@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotbelowcomb" format="2">
+  <unicode hex="0323"/>
+  <anchor x="166" y="0" name="_Lbottom"/>
+  <anchor x="166" y="-428" name="Lbottom"/>
+  <outline>
+    <component base="dotaccentcomb" yOffset="-1570"/>
+  </outline>
+</glyph>

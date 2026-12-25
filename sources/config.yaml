@@ -1,0 +1,21 @@
+sources:
+  - Tamilam.designspace
+familyName: Tamilam
+axisOrder:
+  - wght
+buildVariable: true
+buildStatic: false
+buildWebfont: false
+cleanUp: true
+outputDir: ../fonts
+removeOutlineOverlaps: false
+# cubic-to-quadratic error 0.4 thousandths of the em (default 1), under one unit of the font: a finer setting cuts the curves
+# into shorter pieces, and the shorter a piece, the more the rounding of its points turns it
+extraFontmakeArgs: "--conversion-error 0.0004"
+# the last step puts the smooth points in line and writes the web font
+recipeProvider: googlefonts
+recipe:
+  ../fonts/variable/Tamilam[wght].ttf:
+    - postprocess: exec
+      exe: python
+      args: "../scripts/trueup.py $in --web ../fonts/webfonts/Tamilam[wght].woff2"

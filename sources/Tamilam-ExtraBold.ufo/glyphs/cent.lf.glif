@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cent.lf" format="2">
+  <advance width="1068"/>
+  <anchor x="598" y="218" name="Lbottom"/>
+  <anchor x="594" y="1220" name="Ltop"/>
+  <outline>
+    <contour>
+      <point x="647.516" y="0"/>
+      <point x="670" y="22.484"/>
+      <point x="670" y="50" type="curve"/>
+      <point x="670" y="1350" type="line"/>
+      <point x="670" y="1377.516"/>
+      <point x="647.516" y="1400"/>
+      <point x="620" y="1400" type="curve"/>
+      <point x="534" y="1400" type="line"/>
+      <point x="506.484" y="1400"/>
+      <point x="484" y="1377.516"/>
+      <point x="484" y="1350" type="curve"/>
+      <point x="484" y="50" type="line"/>
+      <point x="484" y="22.484"/>
+      <point x="506.484" y="0"/>
+      <point x="534" y="0" type="curve"/>
+      <point x="620" y="0" type="line"/>
+    </contour>
+    <component base="c" yOffset="200"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

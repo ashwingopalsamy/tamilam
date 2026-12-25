@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="two" format="2">
+  <advance width="1086"/>
+  <unicode hex="0032"/>
+  <outline>
+    <contour>
+      <point x="975.306" y="0"/>
+      <point x="1006" y="30.636"/>
+      <point x="1006" y="68" type="curve"/>
+      <point x="1006" y="185" type="line"/>
+      <point x="1006" y="222.804"/>
+      <point x="975.308" y="253"/>
+      <point x="938" y="253" type="curve"/>
+      <point x="455" y="253" type="line"/>
+      <point x="489.77" y="309.76"/>
+      <point x="542.984" y="355.322"/>
+      <point x="598" y="392" type="curve"/>
+      <point x="733" y="482" type="line"/>
+      <point x="886.01" y="584.008"/>
+      <point x="993" y="695.2"/>
+      <point x="993" y="861" type="curve"/>
+      <point x="993" y="1092.966"/>
+      <point x="810.09" y="1255"/>
+      <point x="512" y="1255" type="curve"/>
+      <point x="283.618" y="1255"/>
+      <point x="122.116" y="1134.366"/>
+      <point x="58" y="985" type="curve"/>
+      <point x="41.248" y="945.974"/>
+      <point x="69.394" y="900.016"/>
+      <point x="115" y="893" type="curve"/>
+      <point x="297" y="865" type="line"/>
+      <point x="321.334" y="861.256"/>
+      <point x="347.508" y="874.648"/>
+      <point x="362" y="900" type="curve"/>
+      <point x="391.01" y="950.748"/>
+      <point x="443.006" y="989"/>
+      <point x="514" y="989" type="curve"/>
+      <point x="628.88" y="989"/>
+      <point x="684" y="934.56"/>
+      <point x="684" y="859" type="curve"/>
+      <point x="684" y="786.72"/>
+      <point x="596.1" y="712.542"/>
+      <point x="526" y="667" type="curve"/>
+      <point x="369" y="565" type="line"/>
+      <point x="200.688" y="455.652"/>
+      <point x="82" y="302.72"/>
+      <point x="82" y="208" type="curve"/>
+      <point x="82" y="80" type="line"/>
+      <point x="82" y="35.816"/>
+      <point x="117.408" y="0"/>
+      <point x="162" y="0" type="curve"/>
+      <point x="938" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

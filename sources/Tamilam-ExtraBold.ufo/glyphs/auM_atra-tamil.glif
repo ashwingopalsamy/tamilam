@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="auMatra-tamil" format="2">
+  <advance width="5574"/>
+  <unicode hex="0BCC"/>
+  <outline>
+    <component base="eMatra-tamil"/>
+    <component base="dottedCircle" xOffset="2158"/>
+    <component base="auLength-tamil" xOffset="3358"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

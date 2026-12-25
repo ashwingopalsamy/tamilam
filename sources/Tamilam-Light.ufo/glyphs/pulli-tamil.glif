@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="pulli-tamil" format="2">
+  <unicode hex="0BCD"/>
+  <anchor x="-772" y="1120" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-829.438" y="1580.0"/>
+      <point x="-876.0" y="1533.438"/>
+      <point x="-876.0" y="1476.0" type="curve"/>
+      <point x="-876.0" y="1418.562"/>
+      <point x="-829.438" y="1372.0"/>
+      <point x="-772.0" y="1372.0" type="curve"/>
+      <point x="-714.562" y="1372.0"/>
+      <point x="-668.0" y="1418.562"/>
+      <point x="-668.0" y="1476.0" type="curve"/>
+      <point x="-668.0" y="1533.438"/>
+      <point x="-714.562" y="1580.0"/>
+      <point x="-772.0" y="1580.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

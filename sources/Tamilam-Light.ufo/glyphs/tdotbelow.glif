@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tdotbelow" format="2">
+  <advance width="734"/>
+  <unicode hex="1E6D"/>
+  <anchor x="360" y="500" name="Lcenter"/>
+  <anchor x="400" y="1450" name="Ltop_caron"/>
+  <anchor x="696" y="1600" name="Ltopright"/>
+  <anchor x="280" y="1312" name="Ltop"/>
+  <anchor x="418" y="-298" name="Lbottom"/>
+  <outline>
+    <component base="t"/>
+    <component base="dotbelowcomb" xOffset="334"/>
+  </outline>
+</glyph>

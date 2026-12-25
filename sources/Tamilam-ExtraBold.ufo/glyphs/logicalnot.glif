@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="logicalnot" format="2">
+  <advance width="1268"/>
+  <unicode hex="00AC"/>
+  <outline>
+    <contour>
+      <point x="260" y="578.77"/>
+      <point x="288.77" y="550"/>
+      <point x="324" y="550" type="curve"/>
+      <point x="756" y="550" type="line"/>
+      <point x="756" y="372" type="line"/>
+      <point x="756" y="336.77"/>
+      <point x="784.77" y="308"/>
+      <point x="820" y="308" type="curve"/>
+      <point x="930" y="308" type="line"/>
+      <point x="965.23" y="308"/>
+      <point x="994" y="336.77"/>
+      <point x="994" y="372" type="curve"/>
+      <point x="994" y="708" type="line"/>
+      <point x="994" y="752.182"/>
+      <point x="958.182" y="788"/>
+      <point x="914" y="788" type="curve"/>
+      <point x="324" y="788" type="line"/>
+      <point x="288.77" y="788"/>
+      <point x="260" y="759.23"/>
+      <point x="260" y="724" type="curve"/>
+      <point x="260" y="614" type="line"/>
+    </contour>
+  </outline>
+</glyph>

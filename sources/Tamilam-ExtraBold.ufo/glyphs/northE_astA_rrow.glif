@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="northEastArrow" format="2">
+  <advance width="1310"/>
+  <unicode hex="2197"/>
+  <outline>
+    <contour>
+      <point x="925" y="631.708"/>
+      <point x="953.708" y="602"/>
+      <point x="990" y="602" type="curve"/>
+      <point x="1102" y="602" type="line"/>
+      <point x="1138.504" y="602"/>
+      <point x="1168" y="631.496"/>
+      <point x="1168" y="668" type="curve"/>
+      <point x="1168" y="1320" type="line"/>
+      <point x="1168" y="1364.182"/>
+      <point x="1132.182" y="1400"/>
+      <point x="1088" y="1400" type="curve"/>
+      <point x="436" y="1400" type="line"/>
+      <point x="399.496" y="1400"/>
+      <point x="370" y="1370.504"/>
+      <point x="370" y="1334" type="curve"/>
+      <point x="370" y="1222" type="line"/>
+      <point x="370" y="1185.706"/>
+      <point x="399.706" y="1157"/>
+      <point x="436" y="1157" type="curve"/>
+      <point x="752" y="1157" type="line"/>
+      <point x="190" y="596" type="line"/>
+      <point x="163.296" y="569.344"/>
+      <point x="163.656" y="527.02"/>
+      <point x="190" y="501" type="curve"/>
+      <point x="271" y="421" type="line"/>
+      <point x="297.172" y="395.152"/>
+      <point x="339.016" y="394.968"/>
+      <point x="365" y="421" type="curve"/>
+      <point x="925" y="982" type="line"/>
+      <point x="925" y="668" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iMatra-tamil.box" format="2">
+  <advance width="484"/>
+  <outline>
+    <contour>
+      <point x="316.0" y="1579.8"/>
+      <point x="97.614" y="1812.0"/>
+      <point x="-194.0" y="1812.0" type="curve"/>
+      <point x="-478.108" y="1812.0"/>
+      <point x="-694.0" y="1591.6"/>
+      <point x="-694.0" y="1292.0" type="curve"/>
+      <point x="-694.0" y="1202.62"/>
+      <point x="-674.786" y="1118.856"/>
+      <point x="-640.0" y="1044.0" type="curve"/>
+      <point x="-629.85" y="1022.156"/>
+      <point x="-602.362" y="1014.556"/>
+      <point x="-581.0" y="1026.0" type="curve"/>
+      <point x="-497.0" y="1071.0" type="line"/>
+      <point x="-484.41" y="1077.744"/>
+      <point x="-480.317" y="1093.522"/>
+      <point x="-486.0" y="1107.0" type="curve"/>
+      <point x="-508.835" y="1161.153"/>
+      <point x="-522.0" y="1224.3"/>
+      <point x="-522.0" y="1292.0" type="curve"/>
+      <point x="-522.0" y="1511.55"/>
+      <point x="-387.08" y="1660.0"/>
+      <point x="-194.0" y="1660.0" type="curve"/>
+      <point x="5.874" y="1660.0"/>
+      <point x="144.0" y="1500.92"/>
+      <point x="144.0" y="1272.0" type="curve"/>
+      <point x="144.0" y="46.0" type="line"/>
+      <point x="144.0" y="20.594"/>
+      <point x="164.594" y="0.0"/>
+      <point x="190.0" y="0.0" type="curve"/>
+      <point x="270.0" y="0.0" type="line"/>
+      <point x="295.406" y="0.0"/>
+      <point x="316.0" y="20.594"/>
+      <point x="316.0" y="46.0" type="curve"/>
+      <point x="316.0" y="1272.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

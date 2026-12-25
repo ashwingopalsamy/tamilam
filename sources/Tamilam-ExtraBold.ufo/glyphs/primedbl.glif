@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="primedbl" format="2">
+  <advance width="874"/>
+  <unicode hex="2033"/>
+  <outline>
+    <component base="quotedbl" yxScale="0.2" xOffset="-234"/>
+  </outline>
+</glyph>

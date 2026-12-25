@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idieresis" format="2">
+  <advance width="622"/>
+  <unicode hex="00CF"/>
+  <anchor x="458" y="0" name="Logonek"/>
+  <anchor x="312" y="1858" name="Ltop"/>
+  <anchor x="26" y="1400" name="Ltopleft"/>
+  <anchor x="296" y="0" name="Lbottom"/>
+  <outline>
+    <contour>
+      <point x="523.372" y="1595"/>
+      <point x="573" y="1645.568"/>
+      <point x="573" y="1705" type="curve"/>
+      <point x="573" y="1764.432"/>
+      <point x="523.372" y="1815"/>
+      <point x="463" y="1815" type="curve"/>
+      <point x="403.366" y="1815"/>
+      <point x="353" y="1764.432"/>
+      <point x="353" y="1705" type="curve"/>
+      <point x="353" y="1645.568"/>
+      <point x="403.366" y="1595"/>
+      <point x="463" y="1595" type="curve"/>
+    </contour>
+    <contour>
+      <point x="218.634" y="1595"/>
+      <point x="269" y="1645.568"/>
+      <point x="269" y="1705" type="curve"/>
+      <point x="269" y="1764.432"/>
+      <point x="218.634" y="1815"/>
+      <point x="159" y="1815" type="curve"/>
+      <point x="98.628" y="1815"/>
+      <point x="49" y="1764.432"/>
+      <point x="49" y="1705" type="curve"/>
+      <point x="49" y="1645.568"/>
+      <point x="98.628" y="1595"/>
+      <point x="159" y="1595" type="curve"/>
+    </contour>
+    <component base="I"/>
+  </outline>
+</glyph>

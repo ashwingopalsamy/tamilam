@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb" format="2">
+  <unicode hex="0303"/>
+  <anchor x="526" y="1000" name="_Ltop"/>
+  <anchor x="526" y="1414" name="Ltop"/>
+  <outline>
+    <contour>
+      <point x="933.856" y="1322.808"/>
+      <point x="910.094" y="1351"/>
+      <point x="878" y="1351" type="curve"/>
+      <point x="786" y="1351" type="line"/>
+      <point x="765.284" y="1351"/>
+      <point x="744.854" y="1335.648"/>
+      <point x="735" y="1312" type="curve"/>
+      <point x="723.33" y="1284.586"/>
+      <point x="706.91" y="1274"/>
+      <point x="683" y="1274" type="curve"/>
+      <point x="603" y="1274"/>
+      <point x="605" y="1418"/>
+      <point x="415" y="1418" type="curve"/>
+      <point x="284.08" y="1418"/>
+      <point x="207.732" y="1346.336"/>
+      <point x="177" y="1214" type="curve"/>
+      <point x="170.144" y="1185.192"/>
+      <point x="193.906" y="1157"/>
+      <point x="226" y="1157" type="curve"/>
+      <point x="318" y="1157" type="line"/>
+      <point x="338.716" y="1157"/>
+      <point x="359.146" y="1172.352"/>
+      <point x="369" y="1196" type="curve"/>
+      <point x="380.67" y="1223.414"/>
+      <point x="397.09" y="1234"/>
+      <point x="421" y="1234" type="curve"/>
+      <point x="501" y="1234"/>
+      <point x="499" y="1090"/>
+      <point x="689" y="1090" type="curve"/>
+      <point x="819.92" y="1090"/>
+      <point x="896.268" y="1161.664"/>
+      <point x="927" y="1294" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

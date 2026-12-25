@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Imacron" format="2">
+  <advance width="530"/>
+  <unicode hex="012A"/>
+  <anchor x="266" y="0" name="Lbottom"/>
+  <anchor x="334" y="0" name="Logonek"/>
+  <anchor x="40" y="1400" name="Ltopleft"/>
+  <anchor x="266" y="1620" name="Ltop"/>
+  <outline>
+    <component base="I"/>
+    <component base="macroncomb" xOffset="-35" yOffset="342"/>
+  </outline>
+</glyph>

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eth" format="2">
+  <advance width="1506"/>
+  <unicode hex="00D0"/>
+  <anchor x="754" y="1342" name="Ltop"/>
+  <anchor x="552" y="0" name="Lbottom"/>
+  <outline>
+    <contour>
+      <point x="775.494" y="638"/>
+      <point x="790" y="652.506"/>
+      <point x="790" y="670" type="curve"/>
+      <point x="790" y="726" type="line"/>
+      <point x="790" y="743.494"/>
+      <point x="775.494" y="758"/>
+      <point x="758" y="758" type="curve"/>
+      <point x="190" y="758" type="line"/>
+      <point x="172.506" y="758"/>
+      <point x="158" y="743.494"/>
+      <point x="158" y="726" type="curve"/>
+      <point x="158" y="670" type="line"/>
+      <point x="158" y="652.506"/>
+      <point x="172.506" y="638"/>
+      <point x="190" y="638" type="curve"/>
+      <point x="758" y="638" type="line"/>
+    </contour>
+    <component base="D" xOffset="138"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="llla_uuMatra-tamil" format="2">
+  <advance width="2676"/>
+  <outline>
+    <contour>
+      <point x="904.0" y="1001.37"/>
+      <point x="749.08" y="1140.0"/>
+      <point x="520.0" y="1140.0" type="curve"/>
+      <point x="373.758" y="1140.0"/>
+      <point x="256.0" y="1027.748"/>
+      <point x="256.0" y="847.0" type="curve"/>
+      <point x="256.0" y="675.176"/>
+      <point x="362.418" y="532.0"/>
+      <point x="560.0" y="532.0" type="curve"/>
+      <point x="738.438" y="532.0"/>
+      <point x="904.0" y="648.776"/>
+      <point x="904.0" y="828.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="500.354" y="728.0"/>
+      <point x="452.0" y="776.354"/>
+      <point x="452.0" y="836.0" type="curve"/>
+      <point x="452.0" y="895.646"/>
+      <point x="500.354" y="944.0"/>
+      <point x="560.0" y="944.0" type="curve"/>
+      <point x="619.646" y="944.0"/>
+      <point x="668.0" y="895.646"/>
+      <point x="668.0" y="836.0" type="curve"/>
+      <point x="668.0" y="776.354"/>
+      <point x="619.646" y="728.0"/>
+      <point x="560.0" y="728.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1016.0" y="214.904"/>
+      <point x="1230.904" y="0.0"/>
+      <point x="1496.0" y="0.0" type="curve"/>
+      <point x="2012.0" y="0.0" type="line"/>
+      <point x="2353.04" y="0.0"/>
+      <point x="2600.0" y="218.688"/>
+      <point x="2600.0" y="560.0" type="curve"/>
+      <point x="2600.0" y="880.318"/>
+      <point x="2382.484" y="1140.0"/>
+      <point x="2064.0" y="1140.0" type="curve"/>
+      <point x="1799.018" y="1140.0"/>
+      <point x="1596.0" y="960.24"/>
+      <point x="1596.0" y="712.0" type="curve"/>
+      <point x="1596.0" y="0.0" type="line"/>
+      <point x="1596.0" y="-213.44"/>
+      <point x="1780.8" y="-368.0"/>
+      <point x="2036.0" y="-368.0" type="curve"/>
+      <point x="2144.0" y="-368.0" type="line"/>
+      <point x="2172.718" y="-368.0"/>
+      <point x="2196.0" y="-344.718"/>
+      <point x="2196.0" y="-316.0" type="curve"/>
+      <point x="2196.0" y="-224.0" type="line"/>
+      <point x="2196.0" y="-195.282"/>
+      <point x="2172.718" y="-172.0"/>
+      <point x="2144.0" y="-172.0" type="curve"/>
+      <point x="2036.0" y="-172.0" type="line"/>
+      <point x="1952.0" y="-172.0"/>
+      <point x="1896.0" y="-103.2"/>
+      <point x="1896.0" y="0.0" type="curve"/>
+      <point x="1896.0" y="712.0" type="line"/>
+      <point x="1896.0" y="829.6"/>
+      <point x="1962.24" y="908.0"/>
+      <point x="2064.0" y="908.0" type="curve"/>
+      <point x="2206.688" y="908.0"/>
+      <point x="2304.0" y="753.854"/>
+      <point x="2304.0" y="560.0" type="curve"/>
+      <point x="2304.0" y="347.622"/>
+      <point x="2187.2" y="232.0"/>
+      <point x="2012.0" y="232.0" type="curve"/>
+      <point x="1496.0" y="232.0" type="line"/>
+      <point x="1396.588" y="232.0"/>
+      <point x="1316.0" y="343.034"/>
+      <point x="1316.0" y="480.0" type="curve"/>
+      <point x="1316.0" y="1040.0" type="line"/>
+      <point x="1316.0" y="1084.182"/>
+      <point x="1280.182" y="1120.0"/>
+      <point x="1236.0" y="1120.0" type="curve"/>
+      <point x="1096.0" y="1120.0" type="line"/>
+      <point x="1051.818" y="1120.0"/>
+      <point x="1016.0" y="1084.182"/>
+      <point x="1016.0" y="1040.0" type="curve"/>
+      <point x="1016.0" y="480.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1469.474" y="-315.028"/>
+      <point x="1257.794" y="-388.0"/>
+      <point x="1044.0" y="-388.0" type="curve"/>
+      <point x="643.03" y="-388.0"/>
+      <point x="372.0" y="-131.32"/>
+      <point x="372.0" y="440.0" type="curve"/>
+      <point x="372.0" y="742.4"/>
+      <point x="431.2" y="944.0"/>
+      <point x="520.0" y="944.0" type="curve"/>
+      <point x="520.0" y="1140.0" type="line"/>
+      <point x="262.48" y="1140.0"/>
+      <point x="76.0" y="846.0"/>
+      <point x="76.0" y="440.0" type="curve"/>
+      <point x="76.0" y="-180.816"/>
+      <point x="512.02" y="-620.0"/>
+      <point x="1044.0" y="-620.0" type="curve"/>
+      <point x="1263.074" y="-620.0"/>
+      <point x="1479.128" y="-545.52"/>
+      <point x="1704.0" y="-468.0" type="curve"/>
+      <point x="1825.834" y="-426.0"/>
+      <point x="1994.082" y="-368.0"/>
+      <point x="2084.0" y="-368.0" type="curve"/>
+      <point x="2084.0" y="-172.0" type="line"/>
+      <point x="1884.372" y="-172.0"/>
+      <point x="1737.996" y="-222.46"/>
+      <point x="1632.0" y="-259.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

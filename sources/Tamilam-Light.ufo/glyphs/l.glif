@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="l" format="2">
+  <advance width="424"/>
+  <unicode hex="006C"/>
+  <anchor x="212" y="0" name="Lbottom"/>
+  <anchor x="280" y="1400" name="Ltop_caron"/>
+  <anchor x="212" y="1400" name="Ltop"/>
+  <outline>
+    <contour>
+      <point x="260.778" y="0"/>
+      <point x="276" y="15.222"/>
+      <point x="276" y="34" type="curve"/>
+      <point x="276" y="1366" type="line"/>
+      <point x="276" y="1384.778"/>
+      <point x="260.778" y="1400"/>
+      <point x="242" y="1400" type="curve"/>
+      <point x="182" y="1400" type="line"/>
+      <point x="163.222" y="1400"/>
+      <point x="148" y="1384.778"/>
+      <point x="148" y="1366" type="curve"/>
+      <point x="148" y="34" type="line"/>
+      <point x="148" y="15.222"/>
+      <point x="163.222" y="0"/>
+      <point x="182" y="0" type="curve"/>
+      <point x="242" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

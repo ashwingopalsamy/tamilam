@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="divisionslash" format="2">
+  <advance width="1248"/>
+  <unicode hex="2215"/>
+  <outline>
+    <contour>
+      <point x="209.934" y="0"/>
+      <point x="222.302" y="6.826"/>
+      <point x="230" y="18" type="curve"/>
+      <point x="1138" y="1336" type="line"/>
+      <point x="1156.516" y="1362.876"/>
+      <point x="1136.97" y="1400"/>
+      <point x="1104" y="1400" type="curve"/>
+      <point x="1052" y="1400" type="line"/>
+      <point x="1038.066" y="1400"/>
+      <point x="1025.698" y="1393.174"/>
+      <point x="1018" y="1382" type="curve"/>
+      <point x="110" y="64" type="line"/>
+      <point x="91.484" y="37.124"/>
+      <point x="111.03" y="0"/>
+      <point x="144" y="0" type="curve"/>
+      <point x="196" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

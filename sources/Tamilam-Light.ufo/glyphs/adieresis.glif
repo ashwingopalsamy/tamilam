@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="adieresis" format="2">
+  <advance width="1004"/>
+  <unicode hex="00E4"/>
+  <anchor x="492" y="0" name="Lbottom"/>
+  <anchor x="886" y="0" name="Logonek"/>
+  <anchor x="504" y="1422" name="Ltop"/>
+  <outline>
+    <component base="a"/>
+    <component base="dieresiscomb" xOffset="226"/>
+  </outline>
+</glyph>

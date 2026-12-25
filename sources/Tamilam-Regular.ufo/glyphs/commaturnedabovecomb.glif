@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnedabovecomb" format="2">
+  <unicode hex="0312"/>
+  <anchor x="96" y="1000" name="_Ltop"/>
+  <anchor x="96" y="1426" name="Ltop"/>
+  <outline>
+    <contour>
+      <point x="168.346" y="1425"/>
+      <point x="156.046" y="1417.658"/>
+      <point x="149" y="1406" type="curve"/>
+      <point x="42" y="1229" type="line"/>
+      <point x="23.284" y="1198.04"/>
+      <point x="45.556" y="1159"/>
+      <point x="81" y="1159" type="curve"/>
+      <point x="158" y="1159" type="line"/>
+      <point x="176.17" y="1159"/>
+      <point x="192.528" y="1169.816"/>
+      <point x="200" y="1187" type="curve"/>
+      <point x="280" y="1371" type="line"/>
+      <point x="291.07" y="1396.46"/>
+      <point x="272.656" y="1425"/>
+      <point x="245" y="1425" type="curve"/>
+      <point x="182" y="1425" type="line"/>
+    </contour>
+  </outline>
+</glyph>

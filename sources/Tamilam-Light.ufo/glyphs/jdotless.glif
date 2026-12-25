@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jdotless" format="2">
+  <advance width="496"/>
+  <unicode hex="0237"/>
+  <anchor x="294" y="1000" name="Ltop"/>
+  <anchor x="102" y="-400" name="Lbottom"/>
+  <outline>
+    <contour>
+      <point x="358" y="966" type="line"/>
+      <point x="358" y="984.778"/>
+      <point x="342.778" y="1000"/>
+      <point x="324" y="1000" type="curve"/>
+      <point x="266" y="1000" type="line"/>
+      <point x="247.222" y="1000"/>
+      <point x="232" y="984.778"/>
+      <point x="232" y="966" type="curve"/>
+      <point x="232" y="-122" type="line"/>
+      <point x="232" y="-250"/>
+      <point x="182" y="-314"/>
+      <point x="82" y="-314" type="curve"/>
+      <point x="58.082" y="-314"/>
+      <point x="20.816" y="-304.37"/>
+      <point x="-32" y="-285" type="curve"/>
+      <point x="-47.84" y="-279.192"/>
+      <point x="-64.856" y="-286.468"/>
+      <point x="-72" y="-302" type="curve"/>
+      <point x="-95" y="-352" type="line"/>
+      <point x="-102.496" y="-368.298"/>
+      <point x="-94.068" y="-387.55"/>
+      <point x="-77" y="-394" type="curve"/>
+      <point x="-14.066" y="-417.782"/>
+      <point x="35.66" y="-430"/>
+      <point x="72" y="-430" type="curve"/>
+      <point x="264" y="-430"/>
+      <point x="358" y="-328"/>
+      <point x="358" y="-124" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

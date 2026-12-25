@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="O" format="2">
+  <advance width="1546"/>
+  <unicode hex="004F"/>
+  <anchor x="778" y="0" name="Lbottom"/>
+  <anchor x="772" y="700" name="Lcenter"/>
+  <anchor x="1382" y="20" name="Logonek"/>
+  <anchor x="772" y="1342" name="Ltop"/>
+  <anchor x="40" y="1400" name="Ltopleft"/>
+  <anchor x="1506" y="1400" name="Ltopright"/>
+  <outline>
+    <contour>
+      <point x="1168.5" y="-24"/>
+      <point x="1447" y="274.5"/>
+      <point x="1447" y="700" type="curve"/>
+      <point x="1447" y="1125.5"/>
+      <point x="1168.5" y="1424"/>
+      <point x="773" y="1424" type="curve"/>
+      <point x="377.5" y="1424"/>
+      <point x="99" y="1125.5"/>
+      <point x="99" y="700" type="curve"/>
+      <point x="99" y="274.5"/>
+      <point x="377.5" y="-24"/>
+      <point x="773" y="-24" type="curve"/>
+    </contour>
+    <contour>
+      <point x="457.5" y="98"/>
+      <point x="234" y="348"/>
+      <point x="234" y="700" type="curve"/>
+      <point x="234" y="1052"/>
+      <point x="457.5" y="1302"/>
+      <point x="773" y="1302" type="curve"/>
+      <point x="1088.5" y="1302"/>
+      <point x="1312" y="1052"/>
+      <point x="1312" y="700" type="curve"/>
+      <point x="1312" y="348"/>
+      <point x="1088.5" y="98"/>
+      <point x="773" y="98" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

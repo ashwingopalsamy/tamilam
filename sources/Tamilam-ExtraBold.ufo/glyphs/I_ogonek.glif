@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iogonek" format="2">
+  <advance width="586"/>
+  <unicode hex="012E"/>
+  <anchor x="296" y="0" name="Lbottom"/>
+  <anchor x="458" y="0" name="Logonek"/>
+  <anchor x="296" y="1384" name="Ltop"/>
+  <anchor x="26" y="1400" name="Ltopleft"/>
+  <outline>
+    <contour>
+      <point x="109.134" y="-47.062"/>
+      <point x="76" y="-122.3"/>
+      <point x="76" y="-196" type="curve"/>
+      <point x="76" y="-346"/>
+      <point x="200" y="-424"/>
+      <point x="360" y="-424" type="curve"/>
+      <point x="401.656" y="-424"/>
+      <point x="436.904" y="-419.222"/>
+      <point x="467" y="-409" type="curve"/>
+      <point x="490.068" y="-401.164"/>
+      <point x="500.254" y="-373.492"/>
+      <point x="489" y="-349" type="curve"/>
+      <point x="438" y="-238" type="line"/>
+      <point x="431.094" y="-222.97"/>
+      <point x="411.834" y="-215.638"/>
+      <point x="393" y="-221" type="curve"/>
+      <point x="382.55" y="-223.976"/>
+      <point x="370.682" y="-226"/>
+      <point x="358" y="-226" type="curve"/>
+      <point x="328" y="-226"/>
+      <point x="308" y="-206"/>
+      <point x="308" y="-178" type="curve"/>
+      <point x="308" y="-127.298"/>
+      <point x="349.224" y="-72.068"/>
+      <point x="409" y="-25" type="curve"/>
+      <point x="431.052" y="-7.636"/>
+      <point x="444" y="17.18"/>
+      <point x="444" y="43" type="curve"/>
+      <point x="444" y="1320" type="line"/>
+      <point x="444" y="1364.182"/>
+      <point x="408.182" y="1400"/>
+      <point x="364" y="1400" type="curve"/>
+      <point x="222" y="1400" type="line"/>
+      <point x="177.818" y="1400"/>
+      <point x="142" y="1364.182"/>
+      <point x="142" y="1320" type="curve"/>
+      <point x="142" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

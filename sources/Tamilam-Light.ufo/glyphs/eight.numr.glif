@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eight.numr" format="2">
+  <advance width="788.8"/>
+  <outline>
+    <contour>
+      <point x="579.2" y="378"/>
+      <point x="699.5" y="472"/>
+      <point x="700" y="610" type="curve"/>
+      <point x="699.5" y="754.4"/>
+      <point x="578.4" y="856"/>
+      <point x="394" y="856" type="curve"/>
+      <point x="209.6" y="856"/>
+      <point x="88.5" y="754.4"/>
+      <point x="88" y="610" type="curve"/>
+      <point x="88.5" y="472"/>
+      <point x="208.8" y="378"/>
+      <point x="394" y="378" type="curve"/>
+    </contour>
+    <contour>
+      <point x="283.8" y="473"/>
+      <point x="204.5" y="536"/>
+      <point x="204" y="621" type="curve"/>
+      <point x="204.5" y="711.6"/>
+      <point x="282.8" y="773"/>
+      <point x="394" y="773" type="curve"/>
+      <point x="505.2" y="773"/>
+      <point x="583.5" y="711.6"/>
+      <point x="584" y="621" type="curve"/>
+      <point x="583.5" y="536"/>
+      <point x="504.2" y="473"/>
+      <point x="394" y="473" type="curve"/>
+    </contour>
+    <contour>
+      <point x="298.6" y="873"/>
+      <point x="228.5" y="928.4"/>
+      <point x="228" y="1009" type="curve"/>
+      <point x="228.5" y="1092"/>
+      <point x="298.6" y="1151"/>
+      <point x="394" y="1151" type="curve"/>
+      <point x="489.4" y="1151"/>
+      <point x="559.5" y="1092"/>
+      <point x="560" y="1009" type="curve"/>
+      <point x="559.5" y="928.4"/>
+      <point x="489.4" y="873"/>
+      <point x="394" y="873" type="curve"/>
+    </contour>
+    <contour>
+      <point x="559.2" y="796"/>
+      <point x="668.5" y="886"/>
+      <point x="668" y="1018" type="curve"/>
+      <point x="668.5" y="1152"/>
+      <point x="560.2" y="1246"/>
+      <point x="394" y="1246" type="curve"/>
+      <point x="227.8" y="1246"/>
+      <point x="119.5" y="1152"/>
+      <point x="120" y="1018" type="curve"/>
+      <point x="119.5" y="886"/>
+      <point x="228.8" y="796"/>
+      <point x="394" y="796" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

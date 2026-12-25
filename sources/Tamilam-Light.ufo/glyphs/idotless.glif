@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idotless" format="2">
+  <advance width="444"/>
+  <unicode hex="0131"/>
+  <anchor x="222" y="0" name="Lbottom"/>
+  <anchor x="284" y="0" name="Logonek"/>
+  <anchor x="222" y="1000" name="Ltop"/>
+  <outline>
+    <contour>
+      <point x="270.778" y="0"/>
+      <point x="286" y="15.222"/>
+      <point x="286" y="34" type="curve"/>
+      <point x="286" y="966" type="line"/>
+      <point x="286" y="984.778"/>
+      <point x="270.778" y="1000"/>
+      <point x="252" y="1000" type="curve"/>
+      <point x="192" y="1000" type="line"/>
+      <point x="173.222" y="1000"/>
+      <point x="158" y="984.778"/>
+      <point x="158" y="966" type="curve"/>
+      <point x="158" y="34" type="line"/>
+      <point x="158" y="15.222"/>
+      <point x="173.222" y="0"/>
+      <point x="192" y="0" type="curve"/>
+      <point x="252" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

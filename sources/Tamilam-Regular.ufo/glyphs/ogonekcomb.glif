@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonekcomb" format="2">
+  <unicode hex="0328"/>
+  <anchor x="404" y="0" name="_Logonek"/>
+  <outline>
+    <contour>
+      <point x="432.858" y="-392.968"/>
+      <point x="439.028" y="-375.218"/>
+      <point x="432" y="-359" type="curve"/>
+      <point x="406" y="-299" type="line"/>
+      <point x="398.576" y="-281.87"/>
+      <point x="378.61" y="-273.394"/>
+      <point x="359" y="-279" type="curve"/>
+      <point x="341.504" y="-284.002"/>
+      <point x="319.61" y="-288"/>
+      <point x="296" y="-288" type="curve"/>
+      <point x="252" y="-288"/>
+      <point x="226" y="-264"/>
+      <point x="226" y="-226" type="curve"/>
+      <point x="226" y="-159.804"/>
+      <point x="276.702" y="-100.026"/>
+      <point x="341" y="-46" type="curve"/>
+      <point x="362.288" y="-28.114"/>
+      <point x="349.266" y="8.676"/>
+      <point x="326" y="12" type="curve"/>
+      <point x="298" y="16" type="line"/>
+      <point x="290.296" y="17.1"/>
+      <point x="282.402" y="15.404"/>
+      <point x="276" y="11" type="curve"/>
+      <point x="178.508" y="-56.072"/>
+      <point x="72" y="-141.176"/>
+      <point x="72" y="-232" type="curve"/>
+      <point x="72" y="-358"/>
+      <point x="164" y="-424"/>
+      <point x="306" y="-424" type="curve"/>
+      <point x="348.006" y="-424"/>
+      <point x="386.158" y="-415.068"/>
+      <point x="418" y="-400" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

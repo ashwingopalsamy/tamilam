@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ampersand" format="2">
+  <advance width="1296"/>
+  <unicode hex="0026"/>
+  <outline>
+    <contour>
+      <point x="1242.362" y="566.252"/>
+      <point x="1210.432" y="600"/>
+      <point x="1170" y="600" type="curve"/>
+      <point x="1046" y="600" type="line"/>
+      <point x="1008.622" y="600"/>
+      <point x="975.282" y="569.21"/>
+      <point x="967" y="528" type="curve"/>
+      <point x="925.57" y="321.854"/>
+      <point x="714.602" y="220"/>
+      <point x="524" y="220" type="curve"/>
+      <point x="438" y="220"/>
+      <point x="378" y="276"/>
+      <point x="378" y="358" type="curve"/>
+      <point x="378" y="434"/>
+      <point x="420.28" y="489.596"/>
+      <point x="478" y="530" type="curve"/>
+      <point x="618" y="628" type="line"/>
+      <point x="863.906" y="800.134"/>
+      <point x="992" y="914"/>
+      <point x="992" y="1078" type="curve"/>
+      <point x="992" y="1284"/>
+      <point x="816" y="1426"/>
+      <point x="572" y="1426" type="curve"/>
+      <point x="348" y="1426"/>
+      <point x="172" y="1284"/>
+      <point x="172" y="1090" type="curve"/>
+      <point x="172" y="1002"/>
+      <point x="212.02" y="922.016"/>
+      <point x="330" y="778" type="curve"/>
+      <point x="620" y="424" type="line"/>
+      <point x="952" y="29" type="line"/>
+      <point x="967.438" y="10.634"/>
+      <point x="989.65" y="0"/>
+      <point x="1013" y="0" type="curve"/>
+      <point x="1142" y="0" type="line"/>
+      <point x="1209.7" y="0"/>
+      <point x="1247.034" y="79.02"/>
+      <point x="1204" y="131" type="curve"/>
+      <point x="824" y="590" type="line"/>
+      <point x="552" y="916" type="line"/>
+      <point x="499.97" y="978.36"/>
+      <point x="452" y="1022"/>
+      <point x="452" y="1088" type="curve"/>
+      <point x="452" y="1152"/>
+      <point x="510" y="1196"/>
+      <point x="586" y="1196" type="curve"/>
+      <point x="662" y="1196"/>
+      <point x="722" y="1156"/>
+      <point x="722" y="1086" type="curve"/>
+      <point x="722" y="990"/>
+      <point x="624.052" y="929.924"/>
+      <point x="572" y="894" type="curve"/>
+      <point x="288" y="698" type="line"/>
+      <point x="164.732" y="612.928"/>
+      <point x="78" y="492"/>
+      <point x="78" y="352" type="curve"/>
+      <point x="78" y="130"/>
+      <point x="256" y="-26"/>
+      <point x="504" y="-26" type="curve"/>
+      <point x="908.858" y="-26"/>
+      <point x="1200.62" y="200.252"/>
+      <point x="1238" y="528" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

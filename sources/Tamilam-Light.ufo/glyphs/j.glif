@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="j" format="2">
+  <advance width="516"/>
+  <unicode hex="006A"/>
+  <anchor x="294" y="1000" name="Ltop"/>
+  <anchor x="102" y="-400" name="Lbottom"/>
+  <outline>
+    <contour>
+      <point x="341" y="1258"/>
+      <point x="378" y="1296"/>
+      <point x="378" y="1342" type="curve"/>
+      <point x="378" y="1388"/>
+      <point x="341" y="1426"/>
+      <point x="295" y="1426" type="curve"/>
+      <point x="249" y="1426"/>
+      <point x="212" y="1388"/>
+      <point x="212" y="1342" type="curve"/>
+      <point x="212" y="1296"/>
+      <point x="249" y="1258"/>
+      <point x="295" y="1258" type="curve"/>
+    </contour>
+    <component base="jdotless"/>
+  </outline>
+</glyph>

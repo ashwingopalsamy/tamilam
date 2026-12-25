@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb" format="2">
+  <unicode hex="0300"/>
+  <anchor x="468" y="1000" name="_Ltop"/>
+  <anchor x="468" y="1402" name="Ltop"/>
+  <outline>
+    <contour>
+      <point x="589.2" y="1120"/>
+      <point x="625.094" y="1195.236"/>
+      <point x="584" y="1246" type="curve"/>
+      <point x="482" y="1372" type="line"/>
+      <point x="466.66" y="1390.95"/>
+      <point x="443.962" y="1402"/>
+      <point x="420" y="1402" type="curve"/>
+      <point x="322" y="1402" type="line"/>
+      <point x="251.662" y="1402"/>
+      <point x="215.696" y="1319.04"/>
+      <point x="263" y="1268" type="curve"/>
+      <point x="377" y="1145" type="line"/>
+      <point x="391.802" y="1129.028"/>
+      <point x="412.196" y="1120"/>
+      <point x="434" y="1120" type="curve"/>
+      <point x="524" y="1120" type="line"/>
+    </contour>
+  </outline>
+</glyph>

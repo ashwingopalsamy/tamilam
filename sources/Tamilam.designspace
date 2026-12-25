@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="300" maximum="800" default="400">
+      <map input="300" output="300"/>
+      <map input="400" output="400"/>
+      <map input="500" output="480"/>
+      <map input="600" output="572"/>
+      <map input="700" output="678"/>
+      <map input="800" output="800"/>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="Tamilam-Light.ufo" name="Tamilam Light" familyname="Tamilam" stylename="Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </source>
+    <source filename="Tamilam-Regular.ufo" name="Tamilam Regular" familyname="Tamilam" stylename="Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="Tamilam-ExtraBold.ufo" name="Tamilam ExtraBold" familyname="Tamilam" stylename="ExtraBold">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Tamilam Light" familyname="Tamilam" stylename="Light" stylemapfamilyname="Tamilam" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance name="Tamilam Regular" familyname="Tamilam" stylename="Regular" stylemapfamilyname="Tamilam" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="Tamilam Medium" familyname="Tamilam" stylename="Medium" stylemapfamilyname="Tamilam" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="480"/>
+      </location>
+    </instance>
+    <instance name="Tamilam SemiBold" familyname="Tamilam" stylename="SemiBold" stylemapfamilyname="Tamilam" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="572"/>
+      </location>
+    </instance>
+    <instance name="Tamilam Bold" familyname="Tamilam" stylename="Bold" stylemapfamilyname="Tamilam" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="678"/>
+      </location>
+    </instance>
+    <instance name="Tamilam ExtraBold" familyname="Tamilam" stylename="ExtraBold" stylemapfamilyname="Tamilam" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

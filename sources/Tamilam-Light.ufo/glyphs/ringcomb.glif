@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringcomb" format="2">
+  <unicode hex="030A"/>
+  <anchor x="273.8" y="1000" name="_Ltop"/>
+  <anchor x="274" y="1468" name="Ltop"/>
+  <outline>
+    <contour>
+      <point x="370.6" y="1131"/>
+      <point x="447" y="1206.4"/>
+      <point x="447" y="1299" type="curve"/>
+      <point x="447" y="1391.6"/>
+      <point x="370.6" y="1467"/>
+      <point x="274" y="1467" type="curve"/>
+      <point x="177.4" y="1467"/>
+      <point x="101" y="1391.6"/>
+      <point x="101" y="1299" type="curve"/>
+      <point x="101" y="1206.4"/>
+      <point x="177.4" y="1131"/>
+      <point x="274" y="1131" type="curve"/>
+    </contour>
+    <contour>
+      <point x="226.698" y="1219"/>
+      <point x="198.5" y="1247.398"/>
+      <point x="198" y="1299" type="curve"/>
+      <point x="198.5" y="1350.602"/>
+      <point x="226.698" y="1379"/>
+      <point x="274" y="1379" type="curve"/>
+      <point x="321.302" y="1379"/>
+      <point x="349.5" y="1350.602"/>
+      <point x="350" y="1299" type="curve"/>
+      <point x="349.5" y="1247.398"/>
+      <point x="321.302" y="1219"/>
+      <point x="274" y="1219" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="danda-deva" format="2">
+  <advance width="568"/>
+  <unicode hex="0964"/>
+  <outline>
+    <contour>
+      <point x="434.0" y="1284.182"/>
+      <point x="398.182" y="1320.0"/>
+      <point x="354.0" y="1320.0" type="curve"/>
+      <point x="214.0" y="1320.0" type="line"/>
+      <point x="169.818" y="1320.0"/>
+      <point x="134.0" y="1284.182"/>
+      <point x="134.0" y="1240.0" type="curve"/>
+      <point x="134.0" y="-120.0" type="line"/>
+      <point x="134.0" y="-164.182"/>
+      <point x="169.818" y="-200.0"/>
+      <point x="214.0" y="-200.0" type="curve"/>
+      <point x="354.0" y="-200.0" type="line"/>
+      <point x="398.182" y="-200.0"/>
+      <point x="434.0" y="-164.182"/>
+      <point x="434.0" y="-120.0" type="curve"/>
+      <point x="434.0" y="1240.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

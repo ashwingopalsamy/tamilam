@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ma-tamil.short" format="2">
+  <advance width="1794"/>
+  <anchor x="926" y="1120" name="top"/>
+  <anchor x="1442" y="1120" name="ii"/>
+  <anchor x="1718" y="1120" name="iic"/>
+  <outline>
+    <contour>
+      <point x="134.0" y="214.904"/>
+      <point x="348.904" y="0.0"/>
+      <point x="614.0" y="0.0" type="curve"/>
+      <point x="1130.0" y="0.0" type="line"/>
+      <point x="1471.04" y="0.0"/>
+      <point x="1718.0" y="209.072"/>
+      <point x="1718.0" y="560.0" type="curve"/>
+      <point x="1422.0" y="560.0" type="line"/>
+      <point x="1422.0" y="372.394"/>
+      <point x="1305.2" y="232.0"/>
+      <point x="1130.0" y="232.0" type="curve"/>
+      <point x="614.0" y="232.0" type="line"/>
+      <point x="514.588" y="232.0"/>
+      <point x="434.0" y="343.034"/>
+      <point x="434.0" y="480.0" type="curve"/>
+      <point x="434.0" y="1040.0" type="line"/>
+      <point x="434.0" y="1084.182"/>
+      <point x="398.182" y="1120.0"/>
+      <point x="354.0" y="1120.0" type="curve"/>
+      <point x="214.0" y="1120.0" type="line"/>
+      <point x="169.818" y="1120.0"/>
+      <point x="134.0" y="1084.182"/>
+      <point x="134.0" y="1040.0" type="curve"/>
+      <point x="134.0" y="480.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="1014.0" y="837.6"/>
+      <point x="1056.78" y="908.0"/>
+      <point x="1152.0" y="908.0" type="curve"/>
+      <point x="1292.066" y="908.0"/>
+      <point x="1422.0" y="755.672"/>
+      <point x="1422.0" y="560.0" type="curve"/>
+      <point x="1586.0" y="560.0" type="line"/>
+      <point x="1586.0" y="844.2"/>
+      <point x="1442.536" y="1140.0"/>
+      <point x="1152.0" y="1140.0" type="curve"/>
+      <point x="930.866" y="1140.0"/>
+      <point x="714.0" y="968.64"/>
+      <point x="714.0" y="732.0" type="curve"/>
+      <point x="714.0" y="116.0" type="line"/>
+      <point x="1014.0" y="116.0" type="line"/>
+      <point x="1014.0" y="732.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

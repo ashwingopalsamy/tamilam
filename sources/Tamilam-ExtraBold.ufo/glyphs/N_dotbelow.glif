@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ndotbelow" format="2">
+  <advance width="1546"/>
+  <unicode hex="1E46"/>
+  <anchor x="770" y="1354" name="Ltop"/>
+  <anchor x="776" y="-428" name="Lbottom"/>
+  <outline>
+    <component base="N"/>
+    <component base="dotbelowcomb" xOffset="610"/>
+  </outline>
+</glyph>

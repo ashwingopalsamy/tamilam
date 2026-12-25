@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idotaccent" format="2">
+  <advance width="540"/>
+  <anchor x="270" y="0" name="Lbottom"/>
+  <anchor x="430" y="0" name="Logonek"/>
+  <anchor x="270" y="1474" name="Ltop"/>
+  <outline>
+    <component base="idotless"/>
+    <component base="dotaccentcomb" xOffset="104"/>
+  </outline>
+</glyph>

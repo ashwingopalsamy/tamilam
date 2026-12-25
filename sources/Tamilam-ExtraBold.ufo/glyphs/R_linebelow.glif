@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rlinebelow" format="2">
+  <advance width="1266"/>
+  <unicode hex="1E5E"/>
+  <anchor x="594" y="1384" name="Ltop"/>
+  <anchor x="650" y="-344" name="Lbottom"/>
+  <outline>
+    <component base="R"/>
+    <component base="macronbelowcomb" xOffset="650"/>
+  </outline>
+</glyph>

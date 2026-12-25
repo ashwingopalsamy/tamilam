@@ -1,0 +1,4 @@
+# Everyone who has contributed to Tamilam, one per line.
+# Name (https://github.com/username)
+
+Ashwin Gopalsamy (https://github.com/ashwingopalsamy)

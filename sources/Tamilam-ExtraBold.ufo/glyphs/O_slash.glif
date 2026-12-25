@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oslash" format="2">
+  <advance width="1584"/>
+  <unicode hex="00D8"/>
+  <anchor x="788" y="0" name="Lbottom"/>
+  <anchor x="786" y="700" name="Lcenter"/>
+  <anchor x="1170" y="20" name="Logonek"/>
+  <anchor x="786" y="1384" name="Ltop"/>
+  <anchor x="28" y="1400" name="Ltopleft"/>
+  <anchor x="1542" y="1400" name="Ltopright"/>
+  <outline>
+    <contour>
+      <point x="306.19" y="0"/>
+      <point x="325.62" y="9.022"/>
+      <point x="339" y="24" type="curve"/>
+      <point x="1427" y="1283" type="line"/>
+      <point x="1466.566" y="1328.764"/>
+      <point x="1433.934" y="1400"/>
+      <point x="1374" y="1400" type="curve"/>
+      <point x="1298" y="1400" type="line"/>
+      <point x="1277.81" y="1400"/>
+      <point x="1258.38" y="1390.978"/>
+      <point x="1245" y="1376" type="curve"/>
+      <point x="157" y="117" type="line"/>
+      <point x="117.434" y="71.236"/>
+      <point x="150.066" y="0"/>
+      <point x="210" y="0" type="curve"/>
+      <point x="286" y="0" type="line"/>
+    </contour>
+    <component base="O" xOffset="-4"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

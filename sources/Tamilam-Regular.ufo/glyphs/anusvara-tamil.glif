@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="anusvara-tamil" format="2">
+  <unicode hex="0B82"/>
+  <anchor x="-780" y="1120" name="_top"/>
+  <outline>
+    <contour>
+      <point x="-536.0" y="1702.758"/>
+      <point x="-645.242" y="1812.0"/>
+      <point x="-780.0" y="1812.0" type="curve"/>
+      <point x="-914.758" y="1812.0"/>
+      <point x="-1024.0" y="1702.758"/>
+      <point x="-1024.0" y="1568.0" type="curve"/>
+      <point x="-1024.0" y="1433.242"/>
+      <point x="-914.758" y="1324.0"/>
+      <point x="-780.0" y="1324.0" type="curve"/>
+      <point x="-645.242" y="1324.0"/>
+      <point x="-536.0" y="1433.242"/>
+      <point x="-536.0" y="1568.0" type="curve"/>
+    </contour>
+    <contour>
+      <point x="-900.0" y="1634.274"/>
+      <point x="-846.274" y="1688.0"/>
+      <point x="-780.0" y="1688.0" type="curve"/>
+      <point x="-713.726" y="1688.0"/>
+      <point x="-660.0" y="1634.274"/>
+      <point x="-660.0" y="1568.0" type="curve"/>
+      <point x="-660.0" y="1501.726"/>
+      <point x="-713.726" y="1448.0"/>
+      <point x="-780.0" y="1448.0" type="curve"/>
+      <point x="-846.274" y="1448.0"/>
+      <point x="-900.0" y="1501.726"/>
+      <point x="-900.0" y="1568.0" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

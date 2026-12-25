@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ldotbelow" format="2">
+  <advance width="446"/>
+  <unicode hex="1E37"/>
+  <anchor x="314" y="1400" name="Ltop_caron"/>
+  <anchor x="224" y="1400" name="Ltop"/>
+  <anchor x="224" y="-336" name="Lbottom"/>
+  <outline>
+    <component base="l"/>
+    <component base="dotbelowcomb" xOffset="118"/>
+  </outline>
+</glyph>

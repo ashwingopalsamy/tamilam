@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omacron" format="2">
+  <advance width="1546"/>
+  <unicode hex="014C"/>
+  <anchor x="778" y="0" name="Lbottom"/>
+  <anchor x="772" y="700" name="Lcenter"/>
+  <anchor x="1382" y="20" name="Logonek"/>
+  <anchor x="772" y="1342" name="Ltop"/>
+  <anchor x="40" y="1400" name="Ltopleft"/>
+  <anchor x="1506" y="1400" name="Ltopright"/>
+  <outline>
+    <contour>
+      <point x="1129.638" y="1500"/>
+      <point x="1144" y="1514.504"/>
+      <point x="1144" y="1532" type="curve"/>
+      <point x="1144" y="1588" type="line"/>
+      <point x="1144" y="1605.496"/>
+      <point x="1129.638" y="1620"/>
+      <point x="1112" y="1620" type="curve"/>
+      <point x="434" y="1620" type="line"/>
+      <point x="416.362" y="1620"/>
+      <point x="402" y="1605.496"/>
+      <point x="402" y="1588" type="curve"/>
+      <point x="402" y="1532" type="line"/>
+      <point x="402" y="1514.504"/>
+      <point x="416.362" y="1500"/>
+      <point x="434" y="1500" type="curve"/>
+      <point x="1112" y="1500" type="line"/>
+    </contour>
+    <component base="O"/>
+  </outline>
+</glyph>

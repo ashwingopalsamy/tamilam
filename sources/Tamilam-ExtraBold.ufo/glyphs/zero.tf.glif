@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zero.tf" format="2">
+  <advance width="1166"/>
+  <outline>
+    <contour>
+      <point x="901.032" y="-21"/>
+      <point x="1127" y="242.88"/>
+      <point x="1127" y="616" type="curve"/>
+      <point x="1127" y="989.12"/>
+      <point x="901.032" y="1253"/>
+      <point x="583" y="1253" type="curve"/>
+      <point x="264.968" y="1253"/>
+      <point x="39" y="989.12"/>
+      <point x="39" y="616" type="curve"/>
+      <point x="39" y="242.88"/>
+      <point x="264.968" y="-21"/>
+      <point x="583" y="-21" type="curve"/>
+    </contour>
+    <contour>
+      <point x="436.568" y="239.5"/>
+      <point x="332" y="395.12"/>
+      <point x="332" y="616" type="curve"/>
+      <point x="332" y="836.88"/>
+      <point x="436.568" y="992.5"/>
+      <point x="583" y="992" type="curve"/>
+      <point x="729.432" y="992.5"/>
+      <point x="834" y="836.88"/>
+      <point x="834" y="616" type="curve"/>
+      <point x="834" y="395.12"/>
+      <point x="729.432" y="239.5"/>
+      <point x="583" y="240" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

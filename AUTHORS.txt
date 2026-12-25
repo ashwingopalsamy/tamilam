@@ -1,0 +1,4 @@
+# The copyright holders of Tamilam ("The Tamilam Project Authors"), one per line.
+# Name (https://github.com/username)
+
+Ashwin Gopalsamy (https://github.com/ashwingopalsamy)

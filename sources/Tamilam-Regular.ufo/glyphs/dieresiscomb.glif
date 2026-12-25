@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresiscomb" format="2">
+  <unicode hex="0308"/>
+  <anchor x="332" y="1000" name="_Ltop"/>
+  <anchor x="332" y="1436" name="Ltop"/>
+  <outline>
+    <contour>
+      <point x="636" y="1234"/>
+      <point x="682" y="1280"/>
+      <point x="682" y="1335" type="curve"/>
+      <point x="682" y="1390"/>
+      <point x="636" y="1436"/>
+      <point x="581" y="1436" type="curve"/>
+      <point x="526" y="1436"/>
+      <point x="480" y="1390"/>
+      <point x="480" y="1335" type="curve"/>
+      <point x="480" y="1280"/>
+      <point x="526" y="1234"/>
+      <point x="581" y="1234" type="curve"/>
+    </contour>
+    <contour>
+      <point x="140" y="1234"/>
+      <point x="186" y="1280"/>
+      <point x="186" y="1335" type="curve"/>
+      <point x="186" y="1390"/>
+      <point x="140" y="1436"/>
+      <point x="85" y="1436" type="curve"/>
+      <point x="30" y="1436"/>
+      <point x="-16" y="1390"/>
+      <point x="-16" y="1335" type="curve"/>
+      <point x="-16" y="1280"/>
+      <point x="30" y="1234"/>
+      <point x="85" y="1234" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

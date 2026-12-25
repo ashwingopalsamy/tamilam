@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb.narrow" format="2">
+  <anchor x="526" y="1000" name="_Ltop"/>
+  <anchor x="526" y="1414" name="Ltop"/>
+  <outline>
+    <contour>
+      <point x="657.478" y="1351"/>
+      <point x="639.912" y="1336.188"/>
+      <point x="635" y="1315" type="curve"/>
+      <point x="627.894" y="1285.32"/>
+      <point x="618.072" y="1274"/>
+      <point x="604" y="1274" type="curve"/>
+      <point x="556.124" y="1274"/>
+      <point x="557.306" y="1418"/>
+      <point x="445" y="1418" type="curve"/>
+      <point x="348.282" y="1418"/>
+      <point x="288.106" y="1341.61"/>
+      <point x="266" y="1202" type="curve"/>
+      <point x="261.738" y="1178.29"/>
+      <point x="280.662" y="1157"/>
+      <point x="305" y="1157" type="curve"/>
+      <point x="374" y="1157" type="line"/>
+      <point x="394.522" y="1157"/>
+      <point x="412.088" y="1171.812"/>
+      <point x="417" y="1193" type="curve"/>
+      <point x="424.106" y="1222.68"/>
+      <point x="433.928" y="1234"/>
+      <point x="448" y="1234" type="curve"/>
+      <point x="495.876" y="1234"/>
+      <point x="494.694" y="1090"/>
+      <point x="607" y="1090" type="curve"/>
+      <point x="703.718" y="1090"/>
+      <point x="763.894" y="1166.39"/>
+      <point x="786" y="1306" type="curve"/>
+      <point x="790.262" y="1329.71"/>
+      <point x="771.338" y="1351"/>
+      <point x="747" y="1351" type="curve"/>
+      <point x="678" y="1351" type="line"/>
+    </contour>
+  </outline>
+</glyph>

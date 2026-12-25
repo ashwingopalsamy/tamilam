@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four.numr" format="2">
+  <advance width="786"/>
+  <outline>
+    <contour>
+      <point x="58" y="578.748"/>
+      <point x="72.748" y="564"/>
+      <point x="91" y="564" type="curve"/>
+      <point x="448" y="564" type="line"/>
+      <point x="448" y="431" type="line"/>
+      <point x="448" y="409.408"/>
+      <point x="465.408" y="392"/>
+      <point x="487" y="392" type="curve"/>
+      <point x="553" y="392" type="line"/>
+      <point x="574.592" y="392"/>
+      <point x="592" y="409.408"/>
+      <point x="592" y="431" type="curve"/>
+      <point x="592" y="564" type="line"/>
+      <point x="708" y="564" type="line"/>
+      <point x="728.044" y="564"/>
+      <point x="744" y="579.956"/>
+      <point x="744" y="600" type="curve"/>
+      <point x="744" y="660" type="line"/>
+      <point x="744" y="680.044"/>
+      <point x="728.044" y="696"/>
+      <point x="708" y="696" type="curve"/>
+      <point x="592" y="696" type="line"/>
+      <point x="592" y="1189" type="line"/>
+      <point x="592" y="1212.658"/>
+      <point x="572.658" y="1232"/>
+      <point x="549" y="1232" type="curve"/>
+      <point x="455" y="1232" type="line"/>
+      <point x="440.52" y="1232"/>
+      <point x="427.188" y="1224.97"/>
+      <point x="419" y="1213" type="curve"/>
+      <point x="64" y="694" type="line"/>
+      <point x="60.36" y="688.678"/>
+      <point x="58" y="682.444"/>
+      <point x="58" y="676" type="curve"/>
+      <point x="58" y="597" type="line"/>
+    </contour>
+    <contour>
+      <point x="448" y="696" type="line"/>
+      <point x="217" y="696" type="line"/>
+      <point x="448" y="1038" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lslash" format="2">
+  <advance width="574"/>
+  <unicode hex="0142"/>
+  <anchor x="286" y="0" name="Lbottom"/>
+  <anchor x="286" y="1384" name="Ltop"/>
+  <anchor x="436" y="1400" name="Ltop_caron"/>
+  <outline>
+    <contour>
+      <point x="550.12" y="722.93"/>
+      <point x="563" y="744.692"/>
+      <point x="563" y="768" type="curve"/>
+      <point x="563" y="859" type="line"/>
+      <point x="563" y="905.956"/>
+      <point x="513.188" y="936.318"/>
+      <point x="472" y="915" type="curve"/>
+      <point x="45" y="694" type="line"/>
+      <point x="23.88" y="683.07"/>
+      <point x="11" y="661.308"/>
+      <point x="11" y="638" type="curve"/>
+      <point x="11" y="547" type="line"/>
+      <point x="11" y="500.044"/>
+      <point x="60.812" y="469.682"/>
+      <point x="102" y="491" type="curve"/>
+      <point x="529" y="712" type="line"/>
+    </contour>
+    <component base="l" xOffset="34"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

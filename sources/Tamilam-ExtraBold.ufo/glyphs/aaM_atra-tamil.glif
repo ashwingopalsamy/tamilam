@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="aaMatra-tamil" format="2">
+  <advance width="1214"/>
+  <unicode hex="0BBE"/>
+  <outline>
+    <contour>
+      <point x="434.0" y="776.966"/>
+      <point x="514.588" y="888.0"/>
+      <point x="614.0" y="888.0" type="curve"/>
+      <point x="1152.0" y="888.0" type="line"/>
+      <point x="1186.242" y="888.0"/>
+      <point x="1214.0" y="915.758"/>
+      <point x="1214.0" y="950.0" type="curve"/>
+      <point x="1214.0" y="1058.0" type="line"/>
+      <point x="1214.0" y="1092.242"/>
+      <point x="1186.242" y="1120.0"/>
+      <point x="1152.0" y="1120.0" type="curve"/>
+      <point x="614.0" y="1120.0" type="line"/>
+      <point x="348.904" y="1120.0"/>
+      <point x="134.0" y="905.096"/>
+      <point x="134.0" y="640.0" type="curve"/>
+      <point x="134.0" y="80.0" type="line"/>
+      <point x="134.0" y="35.818"/>
+      <point x="169.818" y="0.0"/>
+      <point x="214.0" y="0.0" type="curve"/>
+      <point x="354.0" y="0.0" type="line"/>
+      <point x="398.182" y="0.0"/>
+      <point x="434.0" y="35.818"/>
+      <point x="434.0" y="80.0" type="curve"/>
+      <point x="434.0" y="640.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="714.0" y="35.818"/>
+      <point x="749.818" y="0.0"/>
+      <point x="794.0" y="0.0" type="curve"/>
+      <point x="934.0" y="0.0" type="line"/>
+      <point x="978.182" y="0.0"/>
+      <point x="1014.0" y="35.818"/>
+      <point x="1014.0" y="80.0" type="curve"/>
+      <point x="1014.0" y="1004.0" type="line"/>
+      <point x="714.0" y="1004.0" type="line"/>
+      <point x="714.0" y="80.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

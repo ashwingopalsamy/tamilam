@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Nlinebelow" format="2">
+  <advance width="1546"/>
+  <unicode hex="1E48"/>
+  <anchor x="770" y="1354" name="Ltop"/>
+  <anchor x="776" y="-344" name="Lbottom"/>
+  <outline>
+    <component base="N"/>
+    <component base="macronbelowcomb" xOffset="776"/>
+  </outline>
+</glyph>

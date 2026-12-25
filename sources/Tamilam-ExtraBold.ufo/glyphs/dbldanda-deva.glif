@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dbldanda-deva" format="2">
+  <advance width="1048"/>
+  <unicode hex="0965"/>
+  <outline>
+    <contour>
+      <point x="434.0" y="1284.182"/>
+      <point x="398.182" y="1320.0"/>
+      <point x="354.0" y="1320.0" type="curve"/>
+      <point x="214.0" y="1320.0" type="line"/>
+      <point x="169.818" y="1320.0"/>
+      <point x="134.0" y="1284.182"/>
+      <point x="134.0" y="1240.0" type="curve"/>
+      <point x="134.0" y="-120.0" type="line"/>
+      <point x="134.0" y="-164.182"/>
+      <point x="169.818" y="-200.0"/>
+      <point x="214.0" y="-200.0" type="curve"/>
+      <point x="354.0" y="-200.0" type="line"/>
+      <point x="398.182" y="-200.0"/>
+      <point x="434.0" y="-164.182"/>
+      <point x="434.0" y="-120.0" type="curve"/>
+      <point x="434.0" y="1240.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="914.0" y="1284.182"/>
+      <point x="878.182" y="1320.0"/>
+      <point x="834.0" y="1320.0" type="curve"/>
+      <point x="694.0" y="1320.0" type="line"/>
+      <point x="649.818" y="1320.0"/>
+      <point x="614.0" y="1284.182"/>
+      <point x="614.0" y="1240.0" type="curve"/>
+      <point x="614.0" y="-120.0" type="line"/>
+      <point x="614.0" y="-164.182"/>
+      <point x="649.818" y="-200.0"/>
+      <point x="694.0" y="-200.0" type="curve"/>
+      <point x="834.0" y="-200.0" type="line"/>
+      <point x="878.182" y="-200.0"/>
+      <point x="914.0" y="-164.182"/>
+      <point x="914.0" y="-120.0" type="curve"/>
+      <point x="914.0" y="1240.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

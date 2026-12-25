@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcommaaccent" format="2">
+  <advance width="754"/>
+  <unicode hex="021B"/>
+  <anchor x="368" y="500" name="Lcenter"/>
+  <anchor x="368" y="1000" name="Ltop"/>
+  <anchor x="426" y="1440" name="Ltop_caron"/>
+  <anchor x="714" y="1600" name="Ltopright"/>
+  <anchor x="424" y="-400" name="Lbottom"/>
+  <outline>
+    <component base="t"/>
+    <component base="commaaccentcomb" xOffset="226"/>
+  </outline>
+</glyph>

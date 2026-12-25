@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eacute" format="2">
+  <advance width="1186"/>
+  <unicode hex="00C9"/>
+  <anchor x="554" y="0" name="Lbottom"/>
+  <anchor x="1008" y="0" name="Logonek"/>
+  <anchor x="40" y="1400" name="Ltopleft"/>
+  <anchor x="616" y="1736" name="Ltop"/>
+  <outline>
+    <component base="E"/>
+    <component base="acutecomb" xOffset="34" yOffset="335"/>
+  </outline>
+</glyph>

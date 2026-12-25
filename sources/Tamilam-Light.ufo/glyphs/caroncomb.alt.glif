@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb.alt" format="2">
+  <anchor x="0" y="1400" name="_Ltop_caron"/>
+  <outline>
+    <contour>
+      <point x="153.636" y="1056"/>
+      <point x="165.068" y="1063.78"/>
+      <point x="170" y="1076" type="curve"/>
+      <point x="281" y="1351" type="line"/>
+      <point x="290.136" y="1373.636"/>
+      <point x="273.714" y="1398"/>
+      <point x="250" y="1398" type="curve"/>
+      <point x="179" y="1398" type="line"/>
+      <point x="164.084" y="1398"/>
+      <point x="150.56" y="1388.518"/>
+      <point x="146" y="1374" type="curve"/>
+      <point x="59" y="1097" type="line"/>
+      <point x="52.574" y="1076.54"/>
+      <point x="67.566" y="1056"/>
+      <point x="89" y="1056" type="curve"/>
+      <point x="141" y="1056" type="line"/>
+    </contour>
+  </outline>
+</glyph>

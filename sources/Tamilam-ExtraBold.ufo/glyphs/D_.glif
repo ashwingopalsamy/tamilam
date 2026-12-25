@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="D" format="2">
+  <advance width="1406"/>
+  <unicode hex="0044"/>
+  <anchor x="608" y="1384" name="Ltop"/>
+  <anchor x="536" y="0" name="Lbottom"/>
+  <outline>
+    <contour>
+      <point x="1034" y="0"/>
+      <point x="1342" y="290"/>
+      <point x="1342" y="700" type="curve"/>
+      <point x="1342" y="1110"/>
+      <point x="1034" y="1400"/>
+      <point x="596" y="1400" type="curve"/>
+      <point x="222" y="1400" type="line"/>
+      <point x="177.818" y="1400"/>
+      <point x="142" y="1364.182"/>
+      <point x="142" y="1320" type="curve"/>
+      <point x="142" y="80" type="line"/>
+      <point x="142" y="35.818"/>
+      <point x="177.818" y="0"/>
+      <point x="222" y="0" type="curve"/>
+      <point x="596" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="444" y="1116" type="line"/>
+      <point x="596" y="1116" type="line"/>
+      <point x="848" y="1116"/>
+      <point x="1034" y="938"/>
+      <point x="1034" y="700" type="curve"/>
+      <point x="1034" y="462"/>
+      <point x="848" y="284"/>
+      <point x="596" y="284" type="curve"/>
+      <point x="444" y="284" type="line"/>
+    </contour>
+  </outline>
+</glyph>

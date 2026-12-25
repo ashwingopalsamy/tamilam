@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclam" format="2">
+  <advance width="586"/>
+  <unicode hex="0021"/>
+  <outline>
+    <contour>
+      <point x="344.778" y="390"/>
+      <point x="360" y="405.222"/>
+      <point x="360" y="424" type="curve"/>
+      <point x="360" y="1366" type="line"/>
+      <point x="360" y="1384.778"/>
+      <point x="344.778" y="1400"/>
+      <point x="326" y="1400" type="curve"/>
+      <point x="260" y="1400" type="line"/>
+      <point x="241.222" y="1400"/>
+      <point x="226" y="1384.778"/>
+      <point x="226" y="1366" type="curve"/>
+      <point x="226" y="424" type="line"/>
+      <point x="226" y="405.222"/>
+      <point x="241.222" y="390"/>
+      <point x="260" y="390" type="curve"/>
+      <point x="326" y="390" type="line"/>
+    </contour>
+    <contour>
+      <point x="344" y="-28"/>
+      <point x="388" y="16"/>
+      <point x="388" y="68" type="curve"/>
+      <point x="388" y="118"/>
+      <point x="344" y="162"/>
+      <point x="293" y="162" type="curve"/>
+      <point x="242" y="162"/>
+      <point x="198" y="118"/>
+      <point x="198" y="68" type="curve"/>
+      <point x="198" y="16"/>
+      <point x="242" y="-28"/>
+      <point x="293" y="-28" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

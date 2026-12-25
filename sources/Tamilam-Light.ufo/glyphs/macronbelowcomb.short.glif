@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macronbelowcomb.short" format="2">
+  <anchor x="0" y="0" name="_Lbottom"/>
+  <anchor x="0" y="-252" name="Lbottom"/>
+  <outline>
+    <contour>
+      <point x="150" y="-146.506"/>
+      <point x="135.494" y="-132"/>
+      <point x="118" y="-132" type="curve"/>
+      <point x="-118" y="-132" type="line"/>
+      <point x="-135.494" y="-132"/>
+      <point x="-150" y="-146.506"/>
+      <point x="-150" y="-164" type="curve"/>
+      <point x="-150" y="-220" type="line"/>
+      <point x="-150" y="-237.494"/>
+      <point x="-135.494" y="-252"/>
+      <point x="-118" y="-252" type="curve"/>
+      <point x="118" y="-252" type="line"/>
+      <point x="135.494" y="-252"/>
+      <point x="150" y="-237.494"/>
+      <point x="150" y="-220" type="curve"/>
+      <point x="150" y="-164" type="line"/>
+    </contour>
+  </outline>
+</glyph>
